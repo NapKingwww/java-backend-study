@@ -1,0 +1,9 @@
+# Only publish the app, documentation and public screenshots.
+*
+!/.gitignore
+!/index.html
+!/README.md
+!/.nojekyll
+!/assets/
+/assets/*
+!/assets/preview.png
